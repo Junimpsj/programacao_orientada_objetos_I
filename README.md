@@ -1,6 +1,8 @@
 # Programação Orientada a Objetos I
 
 Repositório da disciplina Programação Orientada a Objetos I, em Java.
+O repositório tem mais HTML que Java por causa da geração dos javadocs que a gente tava aprendendo aqui.
+Pra cada atividade que o código em java era até que pequeno foi gerado uma estrutura HTML toda de javadocs então paz e fé.
 
 ## Sobre o projeto
 
